@@ -1,82 +1,79 @@
+
 <!doctype html>
-<html>
+<html lang="en">
 
 <head>
-  <title>Online Flight Ticket Booking </title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link
-    href="//fonts.googleapis.com/css?family=Open+Sans:400,300italic,300,400italic,600,600italic,700,700italic,800,800italic"
-    rel="stylesheet" type="text/css" />
-  <link href="//fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-  <meta name="keywords"
-    content="Flight Ticket Booking  Widget Responsive, Login Form Web Template, Flat Pricing Tables, Flat Drop-Downs, Sign-Up Web Templates, Flat Web Templates, Login Sign-up Responsive Web Template, Smartphone Compatible Web Template, Free Web Designs for Nokia, Samsung, LG, Sony Ericsson, Motorola Web Design" />
-  <script type="application/x-javascript">
-      addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); }
-    </script>
+  <title>Online Flight Ticket Booking</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/jquery-ui.css">
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300italic,300,400italic,600,600italic,700,700italic,800,800italic" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet">
 </head>
 
 <body>
-  <h1>Online Flight Ticket Booking </h1>
+
+  <h1>Online Flight Ticket Booking</h1>
+
   <div class="main-agileinfo">
     <div class="sap_tabs">
       <div id="horizontalTab">
+
         <ul class="resp-tabs-list">
           <li class="resp-tab-item"><span>Round Trip</span></li>
           <li class="resp-tab-item"><span>One way</span></li>
           <li class="resp-tab-item"><span>Multi city</span></li>
         </ul>
+
         <div class="clearfix"></div>
+
         <div class="resp-tabs-container">
+
+          <!-- ROUND TRIP -->
           <div class="tab-1 resp-tab-content roundtrip">
-            <form action="#" method="post" class="flight-search-form">
+            <form class="flight-search-form" action="#" method="post">
+
               <div class="from">
                 <h3>From</h3>
-                <input type="text" name="city" class="city1" placeholder="Type Departure City" required="" />
+                <input type="text" class="city1" placeholder="Type Departure City" required>
               </div>
+
               <div class="to">
                 <h3>To</h3>
-                <input type="text" name="city" class="city2" placeholder="Type Destination City" required="" />
+                <input type="text" class="city2" placeholder="Type Destination City" required>
               </div>
+
               <div class="clear"></div>
+
               <div class="date">
                 <div class="depart">
                   <h3>Depart</h3>
-                  <input id="datepicker" name="Text" type="text" value="mm/dd/yyyy" onfocus="this.value = ''" onblur="
-                        if (this.value == '') {
-                          this.value = 'mm/dd/yyyy';
-                        }
-                      " required="" />
-                  <span class="checkbox1">
-                    <label class="checkbox"><input type="checkbox" name="" checked="" /><i> </i>Flexible with
-                      date</label>
-                  </span>
+                  <input class="departure-date" type="text" placeholder="mm/dd/yyyy" required>
                 </div>
+
                 <div class="return">
                   <h3>Return</h3>
-                  <input id="datepicker1" name="Text" type="text" value="mm/dd/yyyy" onfocus="this.value = ''" onblur="
-                        if (this.value == '') {
-                          this.value = 'mm/dd/yyyy';
-                        }
-                      " required="" />
-                  <span class="checkbox1">
-                    <label class="checkbox"><input type="checkbox" name="" checked="" /><i> </i>Flexible with
-                      date</label>
-                  </span>
+                  <input type="text" class="return-date" placeholder="mm/dd/yyyy">
                 </div>
+
                 <div class="clear"></div>
               </div>
+
               <div class="class">
                 <h3>Class</h3>
-                <select id="w3_country1" onchange=change_country(this.value) class="frm-field required">
-                  <option value="null">Economy</option>
-                  <option value="null">Premium Economy</option>
-                  <option value="null">Business</option>
-                  <option value="null">First class</option>
+                <select class="frm-field required">
+                  <option>Economy</option>
+                  <option>Premium Economy</option>
+                  <option>Business</option>
+                  <option>First class</option>
                 </select>
               </div>
+
               <div class="clear"></div>
+
               <div class="numofppl">
                 <div class="adults">
                   <h3>Adult:(12+ yrs)</h3>
@@ -88,6 +85,7 @@
                     </div>
                   </div>
                 </div>
+
                 <div class="child">
                   <h3>Child:(2-11 yrs)</h3>
                   <div class="quantity">
@@ -100,46 +98,47 @@
                 </div>
                 <div class="clear"></div>
               </div>
+
               <div class="clear"></div>
-              <input type="submit" value="Search Flights" />
+              <input type="submit" value="Search Flights">
             </form>
           </div>
+
+          <!-- ONE WAY -->
           <div class="tab-1 resp-tab-content oneway">
-            <form action="#" method="post" class="flight-search-form">
+            <form class="flight-search-form" action="#" method="post">
+
               <div class="from">
                 <h3>From</h3>
-                <input type="text" name="city" class="city1" placeholder="Type Departure City" required="" />
+                <input type="text" class="city1" placeholder="Type Departure City" required>
               </div>
+
               <div class="to">
                 <h3>To</h3>
-                <input type="text" name="city" class="city2" placeholder="Type Destination City" required="" />
+                <input type="text" class="city2" placeholder="Type Destination City" required>
               </div>
+
               <div class="clear"></div>
+
               <div class="date">
                 <div class="depart">
                   <h3>Depart</h3>
-                  <input class="date" id="datepicker2" name="Text" type="text" value="mm/dd/yyyy"
-                    onfocus="this.value = ''" onblur="
-                        if (this.value == '') {
-                          this.value = 'mm/dd/yyyy';
-                        }
-                      " required="" />
-                  <span class="checkbox1">
-                    <label class="checkbox"><input type="checkbox" name="" checked="" /><i> </i>Flexible with
-                      date</label>
-                  </span>
+                  <input class="departure-date" type="text" placeholder="mm/dd/yyyy" required>
                 </div>
               </div>
+
               <div class="class">
                 <h3>Class</h3>
-                <select id="w3_country1" onchange=change_country(this.value) class="frm-field required">
-                  <option value="null">Economy</option>
-                  <option value="null">Premium Economy</option>
-                  <option value="null">Business</option>
-                  <option value="null">First class</option>
+                <select class="frm-field required">
+                  <option>Economy</option>
+                  <option>Premium Economy</option>
+                  <option>Business</option>
+                  <option>First class</option>
                 </select>
               </div>
+
               <div class="clear"></div>
+
               <div class="numofppl">
                 <div class="adults">
                   <h3>Adult:(12+ yrs)</h3>
@@ -151,6 +150,7 @@
                     </div>
                   </div>
                 </div>
+
                 <div class="child">
                   <h3>Child:(2-11 yrs)</h3>
                   <div class="quantity">
@@ -163,345 +163,879 @@
                 </div>
                 <div class="clear"></div>
               </div>
+
               <div class="clear"></div>
-              <input type="submit" value="Search Flights" />
+              <input type="submit" value="Search Flights">
             </form>
           </div>
+
+          <!-- MULTI CITY -->
           <div class="tab-1 resp-tab-content multicity">
-            <form action="#" method="post" class="flight-search-form">
+            <form class="flight-search-form" action="#" method="post">
+
               <div class="from">
                 <h3>From</h3>
-                <input type="text" name="city" class="city1" placeholder="Type Departure City" required="" />
+                <input type="text" class="city1" placeholder="Type Departure City" required>
               </div>
+
               <div class="to">
                 <h3>To</h3>
-                <input type="text" name="city" class="city2" placeholder="Type Destination City" required="" />
+                <input type="text" class="city2" placeholder="Type Destination City" required>
               </div>
+
               <div class="clear"></div>
+
               <div class="date">
                 <div class="depart">
                   <h3>Depart</h3>
-                  <input class="date" id="datepicker3" name="Text" type="text" value="mm/dd/yyyy"
-                    onfocus="this.value = ''" onblur="
-                        if (this.value == '') {
-                          this.value = 'mm/dd/yyyy';
-                        }
-                      " required="" />
-                  <span class="checkbox1">
-                    <label class="checkbox"><input type="checkbox" name="" checked="" /><i> </i>Flexible with
-                      date</label>
-                  </span>
+                  <input class="departure-date" type="text" placeholder="mm/dd/yyyy" required>
                 </div>
               </div>
+
               <div class="class">
                 <h3>Class</h3>
-                <select id="w3_country1" onchange=change_country(this.value) class="frm-field required">
-                  <option value="null">Economy</option>
-                  <option value="null">Premium Economy</option>
-                  <option value="null">Business</option>
-                  <option value="null">First class</option>
+                <select class="frm-field required">
+                  <option>Economy</option>
+                  <option>Premium Economy</option>
+                  <option>Business</option>
+                  <option>First class</option>
                 </select>
               </div>
+
               <div class="clear"></div>
-              <div id="loadMore">Add City+</div>
-              <div id="showLess">Remove</div>
+              <input type="submit" value="Search Flights">
             </form>
-            <div class="load_more">
-              <ul id="myList">
-                <li>
-                  <div class="l_g spcl">
-                    <form action="#" method="post" class="blackbg">
-                      <div class="from">
-                        <h3>From</h3>
-                        <input type="text" name="city" class="city1" placeholder="Type Departure City" required="" />
-                      </div>
-                      <div class="to">
-                        <h3>To</h3>
-                        <input type="text" name="city" class="city2" placeholder="Type Destination City" required="" />
-                      </div>
-                      <div class="clear"></div>
-                      <div class="date">
-                        <div class="depart">
-                          <h3>Depart</h3>
-                          <input class="date" id="datepicker" name="Text" type="text" value="mm/dd/yyyy"
-                            onfocus="this.value = ''" onblur="
-                                if (this.value == '') {
-                                  this.value = 'mm/dd/yyyy';
-                                }
-                              " required="" />
-                          <span class="checkbox1">
-                            <label class="checkbox"><input type="checkbox" name="" checked="" /><i>
-                              </i>Flexible with date</label>
-                          </span>
-                        </div>
-                      </div>
-                      <div class="clear"></div>
-                    </form>
-                  </div>
-                </li>
-                <form action="#" method="post">
-                  <div class="numofppl">
-                    <div class="adults">
-                      <h3>Adult:(12+ yrs)</h3>
-                      <div class="quantity">
-                        <div class="quantity-select">
-                          <div class="entry value-minus">&nbsp;</div>
-                          <div class="entry value"><span>1</span></div>
-                          <div class="entry value-plus active">&nbsp;</div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="child">
-                      <h3>Child:(2-11 yrs)</h3>
-                      <div class="quantity">
-                        <div class="quantity-select">
-                          <div class="entry value-minus">&nbsp;</div>
-                          <div class="entry value"><span>1</span></div>
-                          <div class="entry value-plus active">&nbsp;</div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="clear"></div>
-                  </div>
-                  <div class="clear"></div>
-                  <input type="submit" value="Search Flights" />
-                </form>
-              </ul>
-            </div>
           </div>
+
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ===== FLIGHT RESULTS SECTION ===== -->
-  <div id="flight-results-section" style="display:none; margin: 30px auto; max-width: 900px; padding: 0 20px;">
+  <!-- FLIGHT RESULTS -->
+  <div id="flight-results-section"
+       style="display:none; margin:30px auto; max-width:900px; padding:0 20px;">
+
     <h2 id="results-heading"
-      style="font-family:'Montserrat',sans-serif; color:#fff; margin-bottom:16px; font-size:22px;">Available Flights
+        style="font-family:Montserrat,sans-serif;color:white;margin-bottom:16px;">
+      Available Flights
     </h2>
+
     <div id="flight-cards-container"></div>
   </div>
+
+  <!-- BOOKING SECTION -->
+  <div id="booking-section"
+       style="display:none;max-width:900px;margin:30px auto;padding:25px 20px;background:#fff;border-radius:10px;">
+
+    <h2 style="color:#222;">Passenger Details</h2>
+
+    <label for="passenger-count">Number of Passengers</label>
+
+    <select id="passenger-count"
+            style="display:block;width:100%;padding:10px;margin:10px 0 20px;">
+      <option value="1">1 Passenger</option>
+      <option value="2">2 Passengers</option>
+      <option value="3">3 Passengers</option>
+      <option value="4">4 Passengers</option>
+      <option value="5">5 Passengers</option>
+      <option value="6">6 Passengers</option>
+    </select>
+
+    <div id="passenger-forms"></div>
+
+    <h2 style="color:#222;margin-top:25px;">Select Your Seats</h2>
+
+    <div id="seat-selection-container">
+      <p>Please select a flight first.</p>
+    </div>
+
+    <p id="booking-message" style="margin-top:15px;font-weight:600;color:#222;"></p>
+
+    <button type="button" id="confirm-booking-btn"
+            style="background:#2563eb;color:white;padding:12px 25px;border:0;border-radius:5px;cursor:pointer;margin-top:20px;">
+      Confirm Booking
+    <!-- Pay Now Button -->
+<button
+  type="button"
+  id="confirm-booking-btn"
+  onclick="confirmBooking()"
+>
+  Confirm Booking
+</button>
+
+<button
+  type="button"
+  id="pay-now-btn"
+  onclick="handlePayNow()"
+  style="display:none;background:#16a34a;color:white;padding:12px 25px;border:0;border-radius:5px;cursor:pointer;margin:20px 0 0 10px;"
+>
+  Pay Now
+</button>
+
+<button
+  type="button"
+  id="pay-later-btn"
+  onclick="handlePayLater()"
+  style="display:none;background:#64748b;color:white;padding:12px 25px;border:0;border-radius:5px;cursor:pointer;margin:20px 0 0 10px;"
+>
+  Pay Later
+</button>
+  </div>
+
+  <!-- FOOTER -->
   <div class="footer-w3l">
     <p class="agileinfo">
-      &copy; 2026 Online Flight Ticket Booking .<a href="#"></a>
+      &copy; 2026 Online Flight Ticket Booking.
     </p>
   </div>
-  <!--script for portfolio-->
-  <script src="js/jquery.min.js"></script>
-  <script src="js/easyResponsiveTabs.js" type="text/javascript"></script>
-  <script type="text/javascript">
+
+  <!-- SCRIPTS -->
+  <script src="./js/jquery.min.js"></script>
+  <script src="./js/easyResponsiveTabs.js"></script>
+  <script src="./js/jquery-ui.js"></script>
+
+  <!-- API AND PAYMENT FILES -->
+  <script src="./js/api.js"></script>
+  <script src="./js/payment.js"></script>
+
+  <script>
+    // ==========================================
+    // GLOBAL VARIABLES
+    // ==========================================
+
+    let selectedFlightId = null;
+    let selectedSeats = [];
+    let currentBookingId = null;
+
+    // ==========================================
+    // PAGE INITIALIZATION
+    // ==========================================
+
     $(document).ready(function () {
-      $("#horizontalTab").easyResponsiveTabs({
-        type: "default",
-        width: "auto",
-        fit: true,
-      });
-    });
-  </script>
-  <!--//script for portfolio-->
-  <!-- Calendar -->
-  <link rel="stylesheet" href="css/jquery-ui.css" />
-  <script src="js/jquery-ui.js"></script>
-  <script>
-    $(function () {
-      $("#datepicker,#datepicker1,#datepicker2,#datepicker3").datepicker();
-    });
-  </script>
-  <!-- //Calendar -->
-  <!--quantity-->
-  <script>
-    $(".value-plus").on("click", function () {
-      var divUpd = $(this).parent().find(".value"),
-        newVal = parseInt(divUpd.text(), 10) + 1;
-      divUpd.text(newVal);
-    });
 
-    $(".value-minus").on("click", function () {
-      var divUpd = $(this).parent().find(".value"),
-        newVal = parseInt(divUpd.text(), 10) - 1;
-      if (newVal >= 1) divUpd.text(newVal);
-    });
-  </script>
-  <!--//quantity-->
-  <!--load more-->
-  <script>
-    $(document).ready(function () {
-      size_li = $("#myList li").size();
-      x = 1;
-      $("#myList li:lt(" + x + ")").show();
-      $("#loadMore").click(function () {
-        x = x + 1 <= size_li ? x + 1 : size_li;
-        $("#myList li:lt(" + x + ")").show();
-      });
-      $("#showLess").click(function () {
-        x = x - 1 < 0 ? 1 : x - 1;
-        $("#myList li")
-          .not(":lt(" + x + ")")
-          .hide();
-      });
-    });
-  </script>
-  <!-- //load-more -->
-
-  <!-- ===== DUMMY FLIGHT ENGINE ===== -->
-  <script>
-    // Dummy flight data
-    var dummyFlights = [
-      { airline: "IndiGo", logo: "✈", from: "DEL", to: "BOM", dep: "06:00", arr: "08:10", dur: "2h 10m", stops: "Non-stop", price: 3999 },
-      { airline: "Air India", logo: "✈", from: "DEL", to: "BOM", dep: "09:30", arr: "11:45", dur: "2h 15m", stops: "Non-stop", price: 4599 },
-      { airline: "SpiceJet", logo: "✈", from: "DEL", to: "BOM", dep: "13:00", arr: "15:20", dur: "2h 20m", stops: "Non-stop", price: 3499 },
-      { airline: "Vistara", logo: "✈", from: "DEL", to: "BOM", dep: "17:45", arr: "19:55", dur: "2h 10m", stops: "Non-stop", price: 5299 },
-      { airline: "GoFirst", logo: "✈", from: "DEL", to: "BOM", dep: "21:00", arr: "23:10", dur: "2h 10m", stops: "Non-stop", price: 3199 },
-      { airline: "IndiGo", logo: "✈", from: "BOM", to: "DEL", dep: "07:00", arr: "09:15", dur: "2h 15m", stops: "Non-stop", price: 4199 },
-      { airline: "Air India", logo: "✈", from: "BOM", to: "DEL", dep: "11:00", arr: "13:20", dur: "2h 20m", stops: "Non-stop", price: 4899 },
-      { airline: "IndiGo", logo: "✈", from: "DEL", to: "BLR", dep: "08:00", arr: "10:45", dur: "2h 45m", stops: "Non-stop", price: 4299 },
-      { airline: "SpiceJet", logo: "✈", from: "DEL", to: "BLR", dep: "14:00", arr: "16:50", dur: "2h 50m", stops: "Non-stop", price: 3799 },
-      { airline: "Vistara", logo: "✈", from: "BLR", to: "DEL", dep: "10:00", arr: "12:55", dur: "2h 55m", stops: "Non-stop", price: 5099 },
-      { airline: "IndiGo", logo: "✈", from: "BOM", to: "BLR", dep: "07:30", arr: "08:50", dur: "1h 20m", stops: "Non-stop", price: 2999 },
-      { airline: "GoFirst", logo: "✈", from: "BOM", to: "BLR", dep: "15:00", arr: "16:15", dur: "1h 15m", stops: "Non-stop", price: 2699 },
-      { airline: "Air India", logo: "✈", from: "BLR", to: "BOM", dep: "09:00", arr: "10:20", dur: "1h 20m", stops: "Non-stop", price: 3299 },
-      { airline: "IndiGo", logo: "✈", from: "DEL", to: "CCU", dep: "06:30", arr: "09:00", dur: "2h 30m", stops: "Non-stop", price: 3899 },
-      { airline: "SpiceJet", logo: "✈", from: "CCU", to: "DEL", dep: "12:00", arr: "14:35", dur: "2h 35m", stops: "Non-stop", price: 3599 },
-    ];
-
-    // City name aliases for flexible matching
-    var cityAliases = {
-      "delhi": "DEL", "new delhi": "DEL", "del": "DEL", "indira gandhi": "DEL",
-      "mumbai": "BOM", "bombay": "BOM", "bom": "BOM",
-      "bangalore": "BLR", "bengaluru": "BLR", "blr": "BLR",
-      "kolkata": "CCU", "calcutta": "CCU", "ccu": "CCU",
-    };
-
-    function resolveCity(input) {
-      if (!input) return null;
-      var key = input.trim().toLowerCase();
-      return cityAliases[key] || input.trim().toUpperCase().substring(0, 3);
-    }
-
-    function renderFlights(fromCity, toCity) {
-      var fromCode = resolveCity(fromCity);
-      var toCode = resolveCity(toCity);
-      var section = document.getElementById("flight-results-section");
-      var container = document.getElementById("flight-cards-container");
-      var heading = document.getElementById("results-heading");
-
-      var matched = dummyFlights.filter(function (f) {
-        return f.from === fromCode && f.to === toCode;
-      });
-
-      // If no matches, show all flights as a fallback demo
-      if (matched.length === 0) {
-        matched = dummyFlights.slice(0, 5);
+      // Responsive tabs
+      if ($.fn.easyResponsiveTabs) {
+        $("#horizontalTab").easyResponsiveTabs({
+          type: "default",
+          width: "auto",
+          fit: true
+        });
       }
 
-      heading.textContent = "Available Flights: " + fromCode + " → " + toCode + " (" + matched.length + " found)";
+      // Date picker
+      if ($.fn.datepicker) {
+        $(".departure-date, .return-date").datepicker({
+          dateFormat: "mm/dd/yy",
+          minDate: 0
+        });
+      }
 
-      container.innerHTML = matched.map(function (f) {
-        return [
-          '<div style="background:#1a1a2e;border:1px solid #2a2a4e;border-radius:12px;padding:18px 24px;margin-bottom:14px;',
-          'display:flex;align-items:center;justify-content:space-between;gap:16px;',
-          'box-shadow:0 4px 15px rgba(0,0,0,0.4);transition:transform 0.2s;"',
-          'onmouseover="this.style.transform=\'translateY(-3px)\'"',
-          'onmouseout="this.style.transform=\'translateY(0)\'"',
-          '>',
-          '<div style="min-width:110px;">',
-          '<div style="font-size:22px;">', f.logo, '</div>',
-          '<div style="color:#a78bfa;font-weight:700;font-size:14px;margin-top:4px;">', f.airline, '</div>',
-          '</div>',
-          '<div style="text-align:center;flex:1;">',
-          '<div style="font-size:26px;font-weight:700;color:#fff;">', f.dep, '</div>',
-          '<div style="color:#888;font-size:12px;">', f.from, '</div>',
-          '</div>',
-          '<div style="text-align:center;flex:1;">',
-          '<div style="color:#888;font-size:12px;margin-bottom:4px;">', f.dur, '</div>',
-          '<div style="border-top:1px dashed #555;position:relative;">',
-          '<span style="position:absolute;top:-8px;left:50%;transform:translateX(-50%);',
-          'background:#1a1a2e;padding:0 6px;font-size:10px;color:#a78bfa;">', f.stops, '</span>',
-          '</div>',
-          '</div>',
-          '<div style="text-align:center;flex:1;">',
-          '<div style="font-size:26px;font-weight:700;color:#fff;">', f.arr, '</div>',
-          '<div style="color:#888;font-size:12px;">', f.to, '</div>',
-          '</div>',
-          '<div style="text-align:right;min-width:110px;">',
-          '<div style="font-size:22px;font-weight:700;color:#34d399;">₹', f.price.toLocaleString('en-IN'), '</div>',
-          '<div style="color:#888;font-size:11px;margin-bottom:8px;">per person</div>',
-          '<button onclick="alert(\'Booking confirmed for ', f.airline, ' flight!\')" ',
-          'style="background:linear-gradient(135deg,#7c3aed,#a78bfa);color:#fff;border:none;',
-          'padding:8px 16px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:600;">',
-          'Book Now</button>',
-          '</div>',
-          '</div>'
-        ].join("");
-      }).join("");
+      // Flight search
+      $(".flight-search-form").on("submit", function (event) {
+        event.preventDefault();
+
+        const fromCity = String($(this).find(".city1").first().val() || "").trim();
+        const toCity = String($(this).find(".city2").first().val() || "").trim();
+        const travelDate = String($(this).find(".departure-date").first().val() || "").trim();
+
+        if (!fromCity || !toCity || !travelDate) {
+          alert("Please enter departure city, destination and date.");
+          return;
+        }
+
+        if (fromCity.toLowerCase() === toCity.toLowerCase()) {
+          alert("Departure and destination cities cannot be same.");
+          return;
+        }
+
+        renderFlights(fromCity, toCity, travelDate);
+      });
+
+      // Passenger count
+      document.getElementById("passenger-count")
+        .addEventListener("change", function () {
+          generatePassengerForms();
+          if (selectedFlightId) renderSeatSelection();
+        });
+
+      // Confirm booking
+      document.getElementById("confirm-booking-btn")
+        .addEventListener("click", confirmBooking);
+
+      // Payment
+      document.getElementById("pay-now-btn")
+        .addEventListener("click", function () {
+
+          if (!currentBookingId) {
+            alert("Please create your booking first.");
+            return;
+          }
+
+          if (typeof payForBooking !== "function") {
+            alert("Payment system is not loaded. Check js/payment.js");
+            return;
+          }
+
+          payForBooking(currentBookingId);
+        });
+
+      generatePassengerForms();
+    });
+
+
+    // ==========================================
+    // DATE CONVERSION
+    // ==========================================
+
+    function convertDateToISO(dateValue) {
+
+      const parts = String(dateValue || "").trim().split("/");
+
+      if (parts.length !== 3) {
+        throw new Error("Please select a valid departure date.");
+      }
+
+      const month = parts[0].padStart(2, "0");
+      const day = parts[1].padStart(2, "0");
+      const year = parts[2];
+
+      if (year.length !== 4) {
+        throw new Error("Please enter date in MM/DD/YYYY format.");
+      }
+
+      const isoDate = `${year}-${month}-${day}`;
+      const parsedDate = new Date(`${isoDate}T00:00:00.000Z`);
+
+      if (
+        Number.isNaN(parsedDate.getTime()) ||
+        parsedDate.toISOString().slice(0, 10) !== isoDate
+      ) {
+        throw new Error("Invalid departure date.");
+      }
+
+      return isoDate;
+    }
+
+
+    // ==========================================
+    // HTML SECURITY
+    // ==========================================
+
+    function escapeHTML(value) {
+      return String(value ?? "").replace(/[&<>"']/g, function (char) {
+        return {
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;"
+        }[char];
+      });
+    }
+
+
+    // ==========================================
+    // TIME FORMAT
+    // ==========================================
+
+    function formatTime(dateValue) {
+      return new Date(dateValue).toLocaleTimeString("en-IN", {
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true
+      });
+    }
+
+    function formatDuration(minutes) {
+      const value = Number(minutes) || 0;
+      const hours = Math.floor(value / 60);
+      const remainingMinutes = value % 60;
+
+      return `${hours}h ${remainingMinutes}m`;
+    }
+
+
+    // ==========================================
+    // REAL FLIGHT SEARCH
+    // ==========================================
+
+    async function renderFlights(fromCity, toCity, travelDate) {
+
+      const section = document.getElementById("flight-results-section");
+      const container = document.getElementById("flight-cards-container");
+      const heading = document.getElementById("results-heading");
 
       section.style.display = "block";
+      container.innerHTML = '<p style="color:white;">Searching available flights...</p>';
+
+      document.getElementById("booking-section").style.display = "none";
+
+      selectedFlightId = null;
+      selectedSeats = [];
+      currentBookingId = null;
+
+      try {
+
+        if (typeof apiRequest !== "function") {
+          throw new Error("API connection is missing. Check js/api.js");
+        }
+
+        const date = convertDateToISO(travelDate);
+
+        const endpoint =
+          `/flights/search?source=${encodeURIComponent(fromCity)}` +
+          `&destination=${encodeURIComponent(toCity)}` +
+          `&date=${encodeURIComponent(date)}`;
+
+        const result = await apiRequest(endpoint);
+
+        if (!result.success) {
+          throw new Error(result.message || "Flight search failed.");
+        }
+
+        const flights = result.flights || [];
+
+        heading.textContent =
+          `Available Flights: ${fromCity} → ${toCity} (${flights.length} found)`;
+
+        if (flights.length === 0) {
+          container.innerHTML =
+            '<p style="color:white;">No flights found for this route and date.</p>';
+          section.scrollIntoView({ behavior: "smooth" });
+          return;
+        }
+
+        container.innerHTML = flights.map(function (flight) {
+
+          return `
+            <div style="
+              background:#1a1a2e;
+              border:1px solid #2a2a4e;
+              border-radius:12px;
+              padding:18px 24px;
+              margin-bottom:14px;
+              display:flex;
+              align-items:center;
+              justify-content:space-between;
+              gap:16px;
+              flex-wrap:wrap;
+              box-shadow:0 4px 15px rgba(0,0,0,0.4);
+            ">
+
+              <div style="min-width:110px;">
+                <div style="font-size:22px;">✈</div>
+                <div style="color:#a78bfa;font-weight:700;">
+                  ${escapeHTML(flight.airline)}
+                </div>
+                <small style="color:#aaa;">
+                  ${escapeHTML(flight.flightNumber)}
+                </small>
+              </div>
+
+              <div style="text-align:center;flex:1;">
+                <div style="font-size:22px;font-weight:700;color:white;">
+                  ${formatTime(flight.departureTime)}
+                </div>
+                <div style="color:#aaa;font-size:12px;">
+                  ${escapeHTML(flight.source)}
+                </div>
+              </div>
+
+              <div style="text-align:center;flex:1;">
+                <div style="color:#aaa;font-size:12px;">
+                  ${formatDuration(flight.duration)}
+                </div>
+                <div style="border-top:1px dashed #777;margin-top:8px;"></div>
+                <small style="color:#a78bfa;">Non-stop</small>
+              </div>
+
+              <div style="text-align:center;flex:1;">
+                <div style="font-size:22px;font-weight:700;color:white;">
+                  ${formatTime(flight.arrivalTime)}
+                </div>
+                <div style="color:#aaa;font-size:12px;">
+                  ${escapeHTML(flight.destination)}
+                </div>
+              </div>
+
+              <div style="text-align:right;min-width:120px;">
+                <div style="font-size:22px;font-weight:700;color:#34d399;">
+                  ₹${Number(flight.price).toLocaleString("en-IN")}
+                </div>
+                <div style="color:#aaa;font-size:11px;">
+                  ${Number(flight.availableSeats)} seats available
+                </div>
+
+                <button
+                  type="button"
+                  onclick="selectFlight('${escapeHTML(flight._id)}')"
+                  style="
+                    background:linear-gradient(135deg,#7c3aed,#a78bfa);
+                    color:white;
+                    border:none;
+                    padding:8px 16px;
+                    border-radius:8px;
+                    cursor:pointer;
+                    margin-top:8px;
+                  ">
+                  Select Flight
+                </button>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+      } catch (error) {
+
+        console.error("Flight Search Error:", error);
+
+        container.innerHTML = `
+          <p style="color:#ff7777;">
+            ${escapeHTML(error.message)}
+          </p>
+        `;
+      }
+
       section.scrollIntoView({ behavior: "smooth", block: "start" });
     }
 
-    // Intercept all search form submissions
-    $(document).ready(function () {
-      $(".flight-search-form").on("submit", function (e) {
-        e.preventDefault(); // stop page reload
-        var fromVal = $(this).find("input.city1").val();
-        var toVal = $(this).find("input.city2").val();
-        if (!fromVal || !toVal) {
-          alert("Please enter both departure and destination cities.");
+
+    // ==========================================
+    // SELECT FLIGHT
+    // ==========================================
+
+    async function selectFlight(flightId) {
+
+      selectedFlightId = flightId;
+      selectedSeats = [];
+      currentBookingId = null;
+
+      const bookingSection = document.getElementById("booking-section");
+      const message = document.getElementById("booking-message");
+      const payButton = document.getElementById("pay-now-btn");
+      const confirmButton = document.getElementById("confirm-booking-btn");
+
+      message.textContent = "";
+      payButton.style.display = "none";
+      confirmButton.style.display = "inline-block";
+      confirmButton.disabled = false;
+      confirmButton.textContent = "Confirm Booking";
+
+      bookingSection.style.display = "block";
+
+      generatePassengerForms();
+      await renderSeatSelection();
+
+      bookingSection.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    }
+
+
+    // ==========================================
+    // PASSENGER FORMS
+    // ==========================================
+
+    function generatePassengerForms() {
+
+      const count = Number(
+        document.getElementById("passenger-count").value
+      );
+
+      const container = document.getElementById("passenger-forms");
+
+      container.innerHTML = "";
+      selectedSeats = [];
+
+      for (let i = 1; i <= count; i++) {
+
+        container.innerHTML += `
+          <div style="
+            border:1px solid #ddd;
+            padding:15px;
+            margin:15px 0;
+            border-radius:8px;
+          ">
+
+            <h3 style="color:#222;">Passenger ${i}</h3>
+
+            <input
+              type="text"
+              class="passenger-name"
+              placeholder="Full Name"
+              maxlength="80"
+              required
+              style="width:100%;padding:10px;margin:8px 0;"
+            >
+
+            <input
+              type="number"
+              class="passenger-age"
+              placeholder="Age"
+              min="1"
+              max="120"
+              required
+              style="width:100%;padding:10px;margin:8px 0;"
+            >
+
+            <select
+              class="passenger-gender"
+              style="width:100%;padding:10px;margin:8px 0;"
+            >
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+
+            <p style="color:#222;">
+              Selected Seat:
+              <strong class="passenger-seat">Not selected</strong>
+            </p>
+          </div>
+        `;
+      }
+
+      updatePassengerSeatLabels();
+    }
+
+
+    // ==========================================
+    // LOAD SEATS FROM BACKEND
+    // ==========================================
+
+    async function renderSeatSelection() {
+
+      const container = document.getElementById("seat-selection-container");
+
+      if (!selectedFlightId) {
+        container.innerHTML = "<p>Please select a flight first.</p>";
+        return;
+      }
+
+      container.innerHTML = "<p>Loading seats...</p>";
+
+      try {
+
+        const result = await apiRequest(
+          `/flights/${selectedFlightId}/seats`
+        );
+
+        const bookedSeats = result.bookedSeats || [];
+        const totalSeats = Number(result.totalSeats) || 180;
+
+        container.innerHTML = `
+          <div style="
+            display:flex;
+            gap:15px;
+            flex-wrap:wrap;
+            margin-bottom:15px;
+            color:#222;
+          ">
+            <span>🟩 Available</span>
+            <span>🟥 Booked</span>
+            <span>🟦 Selected</span>
+          </div>
+
+          <p style="color:#555;margin-bottom:15px;">
+            Select seats equal to the number of passengers.
+          </p>
+
+          <div id="seat-grid" style="
+            display:grid;
+            grid-template-columns:repeat(6,minmax(35px,1fr));
+            gap:8px;
+            max-width:500px;
+          "></div>
+        `;
+
+        const grid = document.getElementById("seat-grid");
+        const seatLetters = ["A", "B", "C", "D", "E", "F"];
+        const totalRows = Math.ceil(totalSeats / 6);
+
+        for (let row = 1; row <= totalRows; row++) {
+
+          for (const letter of seatLetters) {
+
+            const seatNumber = `${row}${letter}`;
+            const seatIndex = (row - 1) * 6 + seatLetters.indexOf(letter);
+
+            if (seatIndex >= totalSeats) continue;
+
+            const isBooked = bookedSeats.includes(seatNumber);
+
+            const button = document.createElement("button");
+
+            button.type = "button";
+            button.textContent = seatNumber;
+            button.disabled = isBooked;
+
+            button.style.padding = "10px 3px";
+            button.style.border = "0";
+            button.style.borderRadius = "5px";
+            button.style.fontWeight = "600";
+            button.style.background = isBooked ? "#ef4444" : "#bbf7d0";
+            button.style.color = isBooked ? "#fff" : "#222";
+            button.style.cursor = isBooked ? "not-allowed" : "pointer";
+
+            button.addEventListener("click", function () {
+
+              const passengerCount = Number(
+                document.getElementById("passenger-count").value
+              );
+
+              if (selectedSeats.includes(seatNumber)) {
+
+                selectedSeats = selectedSeats.filter(
+                  seat => seat !== seatNumber
+                );
+
+              } else {
+
+                if (selectedSeats.length >= passengerCount) {
+                  alert("You have already selected all passenger seats.");
+                  return;
+                }
+
+                selectedSeats.push(seatNumber);
+              }
+
+              updateSeatButtonStyles();
+              updatePassengerSeatLabels();
+            });
+
+            grid.appendChild(button);
+          }
+        }
+
+        updateSeatButtonStyles();
+
+      } catch (error) {
+
+        console.error("Seat Loading Error:", error);
+
+        container.innerHTML = `
+          <p style="color:red;">
+            ${escapeHTML(error.message)}
+          </p>
+        `;
+      }
+    }
+
+
+    // ==========================================
+    // UPDATE SEAT BUTTON COLORS
+    // ==========================================
+
+    function updateSeatButtonStyles() {
+
+      document.querySelectorAll("#seat-grid button").forEach(button => {
+
+        const seatNumber = button.textContent;
+
+        if (button.disabled) {
+          button.style.background = "#ef4444";
+          button.style.color = "#fff";
           return;
         }
-        renderFlights(fromVal, toVal);
+
+        if (selectedSeats.includes(seatNumber)) {
+          button.style.background = "#2563eb";
+          button.style.color = "#fff";
+        } else {
+          button.style.background = "#bbf7d0";
+          button.style.color = "#222";
+        }
       });
-    });
-  </script>
-  <!-- ===== END DUMMY FLIGHT ENGINE ===== -->
+    }
 
-  <script>
-    function calculatePrice() {
-      let travelClass = document.getElementById("travelClass").value;
 
-      let adults = parseInt(document.getElementById("adultCount").innerText);
-      let children = parseInt(
-        document.getElementById("childCount").innerText,
-      );
+    // ==========================================
+    // UPDATE PASSENGER SEAT LABELS
+    // ==========================================
 
-      let passengers = adults + children;
+    function updatePassengerSeatLabels() {
 
-      let pricePerPerson = 0;
-
-      if (travelClass === "Economy") {
-        pricePerPerson = 5000;
-      } else if (travelClass === "Premium") {
-        pricePerPerson = 7000;
-      } else if (travelClass === "Business") {
-        pricePerPerson = 9000;
-      } else {
-        pricePerPerson = 15000;
-      }
-
-      let total = pricePerPerson * passengers;
-
-      let discount = 0;
-      if (passengers >= 5) {
-        discount = total * 0.1;
-      }
-
-      let finalTotal = total - discount;
-
-      document.getElementById("totalPrice").value = "₹ " + finalTotal;
-
-      alert(
-        "Booking Confirmed!\n\n" +
-        "Passengers: " +
-        passengers +
-        "\nTotal: ₹ " +
-        total +
-        "\nDiscount: ₹ " +
-        discount +
-        "\nFinal Price: ₹ " +
-        finalTotal,
+      document.querySelectorAll(".passenger-seat").forEach(
+        (element, index) => {
+          element.textContent = selectedSeats[index] || "Not selected";
+        }
       );
     }
-  </script>
-</body>
 
+
+    // ==========================================
+    // CONFIRM BOOKING
+    // ==========================================
+
+   
+async function confirmBooking() {
+  const message = document.getElementById("booking-message");
+  const confirmButton = document.getElementById("confirm-booking-btn");
+  const payButton = document.getElementById("pay-now-btn");
+  const payLaterButton = document.getElementById("pay-later-btn");
+
+  try {
+    if (!selectedFlightId) {
+      throw new Error("Please select a flight first.");
+    }
+
+    if (typeof getToken !== "function" || !getToken()) {
+      throw new Error("Please login before booking your flight.");
+    }
+
+    const passengerCount = Number(
+      document.getElementById("passenger-count").value
+    );
+
+    const nameInputs = document.querySelectorAll(".passenger-name");
+    const ageInputs = document.querySelectorAll(".passenger-age");
+    const genderInputs = document.querySelectorAll(".passenger-gender");
+
+    if (
+      nameInputs.length !== passengerCount ||
+      ageInputs.length !== passengerCount ||
+      genderInputs.length !== passengerCount
+    ) {
+      throw new Error("Passenger details are incomplete.");
+    }
+
+    if (selectedSeats.length !== passengerCount) {
+      throw new Error(
+        `Please select exactly ${passengerCount} seats.`
+      );
+    }
+
+    const passengers = [];
+
+    for (let i = 0; i < passengerCount; i++) {
+      const name = nameInputs[i].value.trim();
+      const age = Number(ageInputs[i].value);
+      const gender = genderInputs[i].value;
+
+      if (!name) {
+        throw new Error(`Please enter Passenger ${i + 1} name.`);
+      }
+
+      if (!Number.isInteger(age) || age < 1 || age > 120) {
+        throw new Error(`Please enter a valid age for Passenger ${i + 1}.`);
+      }
+
+      if (!["Male", "Female", "Other"].includes(gender)) {
+        throw new Error(`Please select a valid gender for Passenger ${i + 1}.`);
+      }
+
+      passengers.push({
+        name,
+        age,
+        gender,
+        seatNumber: selectedSeats[i]
+      });
+    }
+
+    confirmButton.disabled = true;
+    confirmButton.textContent = "Creating Booking...";
+
+    message.style.color = "#2563eb";
+    message.textContent = "Creating your booking. Please wait...";
+
+    // CREATE BOOKING
+    const result = await apiRequest("/bookings", {
+      method: "POST",
+      body: JSON.stringify({
+        flightId: selectedFlightId,
+        passengers
+      })
+    });
+
+    if (!result.success) {
+      throw new Error(result.message || "Booking creation failed.");
+    }
+
+    const booking =
+      result.booking ||
+      result.data?.booking ||
+      result.data ||
+      result;
+
+    currentBookingId =
+      booking._id ||
+      booking.id ||
+      result.bookingId ||
+      result.data?.bookingId;
+
+    if (!currentBookingId) {
+      throw new Error(
+        "Booking created, but booking ID was not found."
+      );
+    }
+
+    const pnr = booking.pnr || "Generated";
+
+    // SHOW BOOKING DETAILS
+    message.style.color = "green";
+    message.textContent =
+      `Booking created successfully! PNR: ${pnr}. ` +
+      "Payment status: Pending. Choose Pay Now or Pay Later.";
+
+    // SHOW PAYMENT OPTIONS
+    confirmButton.style.display = "none";
+    payButton.style.display = "inline-block";
+    payButton.disabled = false;
+
+    if (payLaterButton) {
+      payLaterButton.style.display = "inline-block";
+      payLaterButton.disabled = false;
+    }
+
+    alert("Booking created successfully!");
+
+  } catch (error) {
+    console.error("Booking Error:", error);
+
+    message.style.color = "red";
+    message.textContent = error.message;
+
+    confirmButton.disabled = false;
+    confirmButton.textContent = "Confirm Booking";
+  }
+}
+
+
+// =====================================
+// PAY NOW
+// =====================================
+async function handlePayNow() {
+  if (!currentBookingId) {
+    alert("Booking ID not found. Please create your booking first.");
+    return;
+  }
+
+  await payForBooking(currentBookingId);
+}
+
+
+// =====================================
+// PAY LATER
+// =====================================
+function handlePayLater() {
+  if (!currentBookingId) {
+    alert("Booking ID not found.");
+    return;
+  }
+
+  const message = document.getElementById("booking-message");
+
+  message.style.color = "#d97706";
+  message.textContent =
+    "Your booking is pending. You can pay later from My Bookings.";
+
+  alert("Payment skipped. Your booking is saved as Pending.");
+}
+
+
+  </script>
+
+</body>
 </html>

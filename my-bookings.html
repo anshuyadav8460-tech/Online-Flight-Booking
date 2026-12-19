@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings - Flight Booking</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .my-bookings-container {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    .booking-card {
+      background: white;
+      padding: 22px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+    }
+
+    .booking-card h3 {
+      color: #2563eb;
+      margin-bottom: 15px;
+    }
+
+    .booking-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .booking-info p {
+      margin: 5px 0;
+      color: #444;
+    }
+
+    .status {
+      font-weight: bold;
+      text-transform: capitalize;
+    }
+
+    .pending { color: #d97706; }
+    .paid { color: #16a34a; }
+    .cancelled { color: #dc2626; }
+
+    .booking-action {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      margin: 5px 8px 5px 0;
+    }
+
+    .pay-btn { background: #16a34a; }
+    .cancel-btn { background: #dc2626; }
+
+    .booking-action:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    #bookings-message {
+      margin: 20px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="my-bookings-container">
+    <h1>My Bookings</h1>
+
+    <p>
+      <a href="index.html">← Back to Home</a>
+    </p>
+
+    <div id="bookings-message">Loading your bookings...</div>
+
+    <div id="bookings-list"></div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/payment.js"></script>
+  <script src="js/my-bookings.js"></script>
+
+</body>
+</html>

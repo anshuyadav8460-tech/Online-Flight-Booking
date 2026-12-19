@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup - Online Flight Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .auth-container {
+            max-width: 420px;
+            margin: 60px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 18px rgba(0,0,0,.12);
+        }
+        .auth-container h2 { text-align: center; }
+        .auth-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        .auth-container button {
+            width: 100%;
+            padding: 12px;
+            background: #0879c9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #signup-message { text-align: center; margin-top: 12px; }
+    </style>
+</head>
+<body>
+
+<div class="auth-container">
+    <h2>Create Account</h2>
+
+    <form id="signup-form">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="password" id="password" placeholder="Password" required minlength="6">
+        <button type="submit">Sign Up</button>
+    </form>
+
+    <p id="signup-message"></p>
+    <p>Already have an account? <a href="login.html">Login</a></p>
+    <p><a href="index.html">Back to Home</a></p>
+</div>
+
+<script src="js/api.js"></script>
+<script>
+document.getElementById("signup-form").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const message = document.getElementById("signup-message");
+
+    const user = {
+        name: document.getElementById("name").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        password: document.getElementById("password").value
+    };
+
+    message.textContent = "Creating account...";
+
+    try {
+        const result = await apiRequest("/auth/signup", {
+            method: "POST",
+            body: JSON.stringify(user)
+        });
+
+        message.textContent = result.message || "Account created successfully!";
+        document.getElementById("signup-form").reset();
+
+        setTimeout(() => {
+            window.location.href = "login.html";
+        }, 1500);
+
+    } catch (error) {
+        message.textContent = error.message;
+    }
+});
+</script>
+
+</body>
+</html>
